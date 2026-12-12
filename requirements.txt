@@ -1,0 +1,6 @@
+# BellowsCalc has no third-party runtime dependencies: it is standard-library
+# only (Python 3.9+).  This file exists so the standard install step is explicit
+# and reproducible; `pip install -r requirements.txt` is a no-op by design.
+#
+# Development / test tooling (optional, never required at runtime):
+#   pytest   - runs the unittest suite as well

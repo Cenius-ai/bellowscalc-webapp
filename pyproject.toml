@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bellowscalc"
+version = "1.0.0"
+description = "Offline forge air-ratio, heat-treat soak-time and quench-medium reference CLI for blacksmiths"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+bellowscalc = "bellowscalc:main"
+
+[tool.setuptools]
+py-modules = ["bellowscalc"]
+
+[tool.ruff]
+# The DATA block keeps one reference record per few lines on purpose: it is
+# meant to be read and audited by a smith, not expanded one field per line.
+line-length = 100
+target-version = "py39"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
