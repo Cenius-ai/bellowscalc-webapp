@@ -1,0 +1,6 @@
+# BellowsCalc batch input: grade,thickness,process
+1045,25,austenitize
+o1,6,austenitize
+4140,38,temper
+440c,4.5,austenitize
+304,12,temper
