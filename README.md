@@ -39,7 +39,7 @@ See [`INSTALL.md`](INSTALL.md) for full setup and usage instructions.
 
 ## Architecture
 
-Folder layout: `examples/`, `tests/`. Kick off `./install.sh` to pull packages and seed the database, then the app is up. Built in Full-stack app (25 files). For environment-specific setup, see [`INSTALL.md`](INSTALL.md).
+Folder layout: `examples/`, `tests/`. Kick off `./install.sh` to pull packages and seed the database, then the app is up. Built in Full-stack app (15 files). For environment-specific setup, see [`INSTALL.md`](INSTALL.md).
 
 ## Usage guide
 
